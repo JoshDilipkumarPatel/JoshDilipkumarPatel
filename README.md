@@ -1,52 +1,59 @@
-# Josh Dilipkumar Patel
+![Josh Dilipkumar Patel | Machine learning engineer working on coding agents, retrieval systems and applied ML](assets/hero.png)
 
-**Machine learning engineer** · Coding agents, retrieval systems and applied ML
+<p align="center">
+  <a href="https://www.linkedin.com/in/josh-d-patel/"><b>LinkedIn</b></a> &nbsp; · &nbsp;
+  <a href="https://www.kaggle.com/joshdilipkumarpatel"><b>Kaggle</b></a> &nbsp; · &nbsp;
+  <a href="https://www.kaggle.com/competitions/gemma-4-developer-agent-paper/writeups/new-writeup-1794504315123"><b>Paper</b></a> &nbsp; · &nbsp;
+  <a href="https://github.com/JoshDilipkumarPatel/Dark-Fleet-Round-2/releases/download/round-2/Dark_Fleet_Josh_Patel.pdf"><b>Report</b></a>
+</p>
 
-[LinkedIn](https://www.linkedin.com/in/josh-d-patel/) &nbsp; / &nbsp; [Kaggle](https://www.kaggle.com/joshdilipkumarpatel) &nbsp; / &nbsp; [Gemma 4 paper](https://www.kaggle.com/competitions/gemma-4-developer-agent-paper/writeups/new-writeup-1794504315123) &nbsp; / &nbsp; [Dark Fleet report](https://github.com/JoshDilipkumarPatel/Dark-Fleet-Round-2/releases/download/round-2/Dark_Fleet_Josh_Patel.pdf)
-
-I build ML systems and the tests that tell me when they’re wrong. Lately, I’ve been investigating why a coding agent’s evaluator rejected correct patches and how to recognise ship behaviour when tracking data is incomplete.
+I build ML systems and the tests that tell me when they’re wrong. Recently, I’ve been exploring how coding agents find the right function and how classifiers learn from noisy field reports.
 
 ## Featured work
 
-### [Gemma 4 · Debugging a 31B coding agent](https://github.com/JoshDilipkumarPatel/Gemma-4-Developer-Agent-Competition-Google)
+[![Gemma 4 · Debugging a 31B coding agent](assets/agent.png)](https://github.com/JoshDilipkumarPatel/Gemma-4-Developer-Agent-Competition-Google)
 
 My local evaluator accepted **52 of 129** known-good patches. The competition container accepted **127**. That gap became the starting point for my Google Gemma 4 Developer Agent paper, *Measuring a Measuring Instrument*.
 
-I built `content-scout`, a Python code locator that combines BM25 search with syntax trees. It found the reference file in the **top three for 31 of 35 tasks**. I then tested a three-stage agent that used a LoRA adapter only for editing. On the same development cohort, tasks with repeated edit errors fell from 14 to 1 compared with the global adapter.
+I built `content-scout` to find code using BM25 and Python syntax trees. It ranked the right file in the **top three for 31 of 35 tasks**. On that same cohort, moving to a three-stage agent that used LoRA only for edits reduced tasks with repeated edit errors **from 14 to 1**.
 
-[Read the paper](https://www.kaggle.com/competitions/gemma-4-developer-agent-paper/writeups/new-writeup-1794504315123) · [Run the locator on Kaggle](https://www.kaggle.com/code/joshdilipkumarpatel/gemma-4-debugging-a-31b-coding-agent) · [Explore the architecture](https://joshdilipkumarpatel.github.io/Gemma-4-Developer-Agent-Competition-Google/)
+[**Repository**](https://github.com/JoshDilipkumarPatel/Gemma-4-Developer-Agent-Competition-Google) · [Paper](https://www.kaggle.com/competitions/gemma-4-developer-agent-paper/writeups/new-writeup-1794504315123) · [Kaggle demo](https://www.kaggle.com/code/joshdilipkumarpatel/gemma-4-debugging-a-31b-coding-agent) · [Architecture](https://joshdilipkumarpatel.github.io/Gemma-4-Developer-Agent-Competition-Google/)
 
-### [Dark Fleet · 5th place in ML Challenge Round 2](https://github.com/JoshDilipkumarPatel/Dark-Fleet-Round-2)
+[![Dark Fleet · 5th place in ML Challenge Round 2](assets/ship.png)](https://github.com/JoshDilipkumarPatel/Dark-Fleet-Round-2)
 
-My team classified **15,000 ships across 18 behaviours** in the Bay of Bengal using noisy training reports from the Arabian Sea. An early model called 143 of 184 waiting ships anchored. We split the problem into estimating how many ships belonged to each class and ranking which ships fit it best.
+My team classified **15,000 ships across 18 behaviours** in the Bay of Bengal using noisy reports from the Arabian Sea. An early model called 143 of 184 waiting ships anchored. We split the problem into estimating class counts and ranking which ships fit each class best.
 
-We used motion patterns and encounters across 40,000 Bay tracks to adapt those estimates. Our public macro-F1 rose from **0.2964 to 0.4361**. Our final leaderboard score was **0.4352**.
+We used motion patterns and encounters across 40,000 Bay tracks to adapt those estimates. Our public macro-F1 rose **from 0.2964 to 0.4361**. Our final leaderboard score was **0.4352**.
 
-[Verified notebook](https://github.com/JoshDilipkumarPatel/Dark-Fleet-Round-2/blob/main/Dark_Fleet_v4.ipynb) · [Kaggle walkthrough](https://www.kaggle.com/code/joshdilipkumarpatel/dark-fleet-5th-place-in-ais-classification) · [Five-page report](https://github.com/JoshDilipkumarPatel/Dark-Fleet-Round-2/releases/download/round-2/Dark_Fleet_Josh_Patel.pdf)
+[**Repository**](https://github.com/JoshDilipkumarPatel/Dark-Fleet-Round-2) · [Notebook](https://github.com/JoshDilipkumarPatel/Dark-Fleet-Round-2/blob/main/Dark_Fleet_v4.ipynb) · [Kaggle](https://www.kaggle.com/code/joshdilipkumarpatel/dark-fleet-5th-place-in-ais-classification) · [Report](https://github.com/JoshDilipkumarPatel/Dark-Fleet-Round-2/releases/download/round-2/Dark_Fleet_Josh_Patel.pdf)
 
 ## ML engineering at [Nexvia](https://github.com/JoshDilipkumarPatel/Nexvia-Internship)
 
-During my AI/ML engineering internship, I worked on two systems for ranking products and flagging suspicious transactions.
+During my AI/ML engineering internship, I worked on two ranking problems.
 
-- **Recommendations.** I built a two-tower retrieval model with TensorFlow Recommenders, indexed candidate embeddings in FAISS and reranked them with DCN-v2. The retrieval stage achieved **0.966 validation Recall@100**.
-- **Fraud detection.** I combined transaction-level XGBoost scores with GraphSAGE signals from shared devices and IP addresses. I used precision-recall AUC to evaluate performance on rare fraud cases.
+**Recommendations**  ·  I built a two-tower retrieval model with TensorFlow Recommenders, indexed candidates in FAISS and reranked them with DCN-v2. The retrieval stage achieved **0.966 validation Recall@100**.
+
+**Fraud detection**  ·  I combined transaction-level XGBoost scores with GraphSAGE signals from shared devices and IP addresses. I used precision-recall AUC to evaluate performance on rare fraud cases.
 
 ## Retrieval and evaluation
 
-I studied whether 4-bit quantization changes how faithfully a language model uses retrieved evidence. I compared FP16 and INT4 Llama 3 on **1,000 paired RAGTruth queries**, keeping retrieval, chunking and decoding fixed. I ran generation and evaluation in separate stages to fit within 16 GB of GPU memory.
+**How does 4-bit quantization affect faithfulness to retrieved evidence?** I compared FP16 and INT4 Llama 3 on **1,000 paired RAGTruth queries**, keeping retrieval, chunking and decoding fixed. Running generation and evaluation separately kept the experiment within 16 GB of GPU memory.
 
 | Project | What I built |
 |:--|:--|
-| [Enterprise RAG](https://github.com/JoshDilipkumarPatel/Enterprise-RAG-Intelligence-Challenge) | A search pipeline that checks document permissions before retrieval and tests both ranking quality and access control. |
-| [Offline RAG](https://github.com/JoshDilipkumarPatel/Local-Retrieval-Augmented-Text-Generation) | Local question answering with sentence embeddings, FAISS and a transformer running without an external API. |
-| [Story Recall](https://github.com/JoshDilipkumarPatel/Story-Recall-Bot-Using-Narrative-Memory-System) | A narrative memory system where older details fade and frequently recalled events gain priority. |
+| [Enterprise RAG](https://github.com/JoshDilipkumarPatel/Enterprise-RAG-Intelligence-Challenge) | Permission-aware search with tests for ranking quality and document access. |
+| [Offline RAG](https://github.com/JoshDilipkumarPatel/Local-Retrieval-Augmented-Text-Generation) | Local question answering with sentence embeddings, FAISS and a transformer. |
+| [Story Recall](https://github.com/JoshDilipkumarPatel/Story-Recall-Bot-Using-Narrative-Memory-System) | Narrative memory that prioritizes frequently recalled events as older details fade. |
 
-## More projects
+<details>
+<summary><strong>More projects</strong></summary>
 
 - [Forecasting API](https://github.com/JoshDilipkumarPatel/End-to-End-Time-Series-Forecasting-System-with-API) · Compare four model families per state and serve eight-week beverage sales forecasts through FastAPI.
 - [Sales forecasting](https://github.com/JoshDilipkumarPatel/Time-Series-Sales-Forecasting) · Model seasonal demand with LightGBM, lag features and time-aware validation.
 - [Video super-resolution](https://github.com/JoshDilipkumarPatel/Video-Conversion-from-SD-to-HD-using-Diffusion-Model) · Upscale SD footage with diffusion models and reduce flicker between frames.
 - [CI/CD for a Java application](https://github.com/JoshDilipkumarPatel/Cloud-Project) · Automate builds and deployments with Jenkins, Docker and Kubernetes.
+
+</details>
 
 ---
 
