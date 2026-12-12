@@ -27,9 +27,11 @@ I built `content-scout` to find code using BM25 and Python syntax trees. It rank
 
 [![Dark Fleet · 5th place in ML Challenge Round 2](assets/ship.png)](https://github.com/JoshDilipkumarPatel/Dark-Fleet-Round-2)
 
+**5th place in Round 2** of the [Hack4Hack ML Challenge 2026](https://hack4hack.com/hackathons/ml-challenge-qg4o)
+
 My team classified **15,000 ships across 18 behaviours** in the Bay of Bengal using noisy reports from the Arabian Sea. An early model called 143 of 184 waiting ships anchored. We split the problem into estimating class counts and ranking which ships fit each class best.
 
-We used motion patterns and encounters across 40,000 Bay tracks to adapt those estimates. We finished **5th**. V4 led our public submissions with **0.4361 macro-F1**. V5 scored highest on the private split at **0.4361**.
+We used motion patterns and encounters across 40,000 Bay tracks to adapt those estimates. Our public macro-F1 rose from **0.2964 to 0.4361** with V4. V5 earned our best private macro-F1 of **0.4361**.
 
 [**Repository**](https://github.com/JoshDilipkumarPatel/Dark-Fleet-Round-2) · [Notebook](https://github.com/JoshDilipkumarPatel/Dark-Fleet-Round-2/blob/main/Dark_Fleet_v4.ipynb) · [Kaggle](https://www.kaggle.com/code/joshdilipkumarpatel/dark-fleet-5th-place-in-ais-classification) · [Report](https://github.com/JoshDilipkumarPatel/Dark-Fleet-Round-2/releases/download/round-2/Dark_Fleet_Josh_Patel.pdf)
 
