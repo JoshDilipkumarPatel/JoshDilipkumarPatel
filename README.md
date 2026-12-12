@@ -1,159 +1,53 @@
-<div align="center">
+# Josh Dilipkumar Patel
 
-```
-        ██╗ ██████╗ ███████╗██╗  ██╗
-        ██║██╔═══██╗██╔════╝██║  ██║
-        ██║██║   ██║███████╗███████║
-        ██║██║   ██║╚════██║██╔══██║
-    ██████║╚██████╔╝███████║██║  ██║
-    ╚═════╝ ╚═════╝ ╚══════╝╚═╝  ╚═╝
-```
+**Machine learning engineer** · Coding agents, retrieval systems and applied ML
 
-### `> building intelligent systems, one model at a time.`
+[LinkedIn](https://www.linkedin.com/in/josh-d-patel/) &nbsp; / &nbsp; [Kaggle](https://www.kaggle.com/joshdilipkumarpatel) &nbsp; / &nbsp; [Gemma 4 paper](https://www.kaggle.com/competitions/gemma-4-developer-agent-paper/writeups/new-writeup-1794504315123) &nbsp; / &nbsp; [Dark Fleet report](https://github.com/JoshDilipkumarPatel/Dark-Fleet-Round-2/releases/download/round-2/Dark_Fleet_Josh_Patel.pdf)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1000&color=00F5A0&center=true&vCenter=true&width=600&lines=ML+Engineer+%7C+AI+Builder+%7C+TechMAN;LLMs+%2B+Diffusion+Models+%2B+RAG+Systems;Blockchain+%2B+CI%2FCD+%2B+Data+Pipelines;Turning+data+into+decisions...;Open+to+interesting+projects+%F0%9F%9A%80)](https://git.io/typing-svg)
+I build ML systems and the tests that tell me when they’re wrong. Lately, I’ve been investigating why a coding agent’s evaluator rejected correct patches and how to recognise ship behaviour when tracking data is incomplete.
 
-</div>
+## Featured work
 
----
+### [Gemma 4 · Debugging a 31B coding agent](https://github.com/JoshDilipkumarPatel/Gemma-4-Developer-Agent-Competition-Google)
 
-## `whoami`
+My local evaluator accepted **52 of 129** known-good patches. The competition container accepted **127**. That gap became the starting point for my Google Gemma 4 Developer Agent paper, *Measuring a Measuring Instrument*.
 
-```python
-josh = {
-    "name"        : "Josh Dilipkumar Patel",
-    "role"        : "ML Engineer & AI Builder",
-    "focus"       : ["LLMs", "Generative AI", "Deep Learning", "Data Science"],
-    "also_builds" : ["Blockchain Apps", "CI/CD Tools", "ETL Pipelines", "Web Apps"],
-    "cloud"       : ["AWS", "GCP", "Azure"],
-    "status"      : "🟢 Open to interesting projects",
-    "motto"       : "If it can be learned, it can be automated.",
-}
-```
+I built `content-scout`, a Python code locator that combines BM25 search with syntax trees. It found the reference file in the **top three for 31 of 35 tasks**. I then tested a three-stage agent that used a LoRA adapter only for editing. On the same development cohort, tasks with repeated edit errors fell from 14 to 1 compared with the global adapter.
 
-I build AI systems that **think**, **remember**, and **generate** — from fully offline RAG pipelines and diffusion-based video upscalers to decentralized blockchain apps and visual CI/CD designers. I love working at the intersection of research and real-world impact.
+[Read the paper](https://www.kaggle.com/competitions/gemma-4-developer-agent-paper/writeups/new-writeup-1794504315123) · [Run the locator on Kaggle](https://www.kaggle.com/code/joshdilipkumarpatel/gemma-4-debugging-a-31b-coding-agent) · [Explore the architecture](https://joshdilipkumarpatel.github.io/Gemma-4-Developer-Agent-Competition-Google/)
 
----
+### [Dark Fleet · 5th place in ML Challenge Round 2](https://github.com/JoshDilipkumarPatel/Dark-Fleet-Round-2)
 
-## `skills --list`
+My team classified **15,000 ships across 18 behaviours** in the Bay of Bengal using noisy training reports from the Arabian Sea. An early model called 143 of 184 waiting ships anchored. We split the problem into estimating how many ships belonged to each class and ranking which ships fit it best.
 
-<div align="center">
+We used motion patterns and encounters across 40,000 Bay tracks to adapt those estimates. Our public macro-F1 rose from **0.2964 to 0.4361**. Our final leaderboard score was **0.4352**.
 
-**Languages & Core**
+[Verified notebook](https://github.com/JoshDilipkumarPatel/Dark-Fleet-Round-2/blob/main/Dark_Fleet_v4.ipynb) · [Kaggle walkthrough](https://www.kaggle.com/code/joshdilipkumarpatel/dark-fleet-5th-place-in-ais-classification) · [Five-page report](https://github.com/JoshDilipkumarPatel/Dark-Fleet-Round-2/releases/download/round-2/Dark_Fleet_Josh_Patel.pdf)
 
-![Python](https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=00F5A0)
-![SQL](https://img.shields.io/badge/SQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=00F5A0)
-![Solidity](https://img.shields.io/badge/Solidity-0d1117?style=for-the-badge&logo=solidity&logoColor=00F5A0)
+## ML engineering at [Nexvia](https://github.com/JoshDilipkumarPatel/Nexvia-Internship)
 
-**AI / ML Stack**
+During my AI/ML engineering internship, I worked on two systems for ranking products and flagging suspicious transactions.
 
-![PyTorch](https://img.shields.io/badge/PyTorch-0d1117?style=for-the-badge&logo=pytorch&logoColor=00F5A0)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-0d1117?style=for-the-badge&logo=huggingface&logoColor=00F5A0)
-![LangChain](https://img.shields.io/badge/LangChain-0d1117?style=for-the-badge&logo=chainlink&logoColor=00F5A0)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-0d1117?style=for-the-badge&logo=scikit-learn&logoColor=00F5A0)
-![LightGBM](https://img.shields.io/badge/LightGBM-0d1117?style=for-the-badge&logo=leaf&logoColor=00F5A0)
-![OpenCV](https://img.shields.io/badge/OpenCV-0d1117?style=for-the-badge&logo=opencv&logoColor=00F5A0)
-![FAISS](https://img.shields.io/badge/FAISS-0d1117?style=for-the-badge&logo=meta&logoColor=00F5A0)
-![Streamlit](https://img.shields.io/badge/Streamlit-0d1117?style=for-the-badge&logo=streamlit&logoColor=00F5A0)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-0d1117?style=for-the-badge&logo=databricks&logoColor=00F5A0)
+- **Recommendations.** I built a two-tower retrieval model with TensorFlow Recommenders, indexed candidate embeddings in FAISS and reranked them with DCN-v2. The retrieval stage achieved **0.966 validation Recall@100**.
+- **Fraud detection.** I combined transaction-level XGBoost scores with GraphSAGE signals from shared devices and IP addresses. I used precision-recall AUC to evaluate performance on rare fraud cases.
 
-**Web & Backend**
+## Retrieval and evaluation
 
-![React](https://img.shields.io/badge/React-0d1117?style=for-the-badge&logo=react&logoColor=00F5A0)
-![FastAPI](https://img.shields.io/badge/FastAPI-0d1117?style=for-the-badge&logo=fastapi&logoColor=00F5A0)
-![Django](https://img.shields.io/badge/Django-0d1117?style=for-the-badge&logo=django&logoColor=00F5A0)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=00F5A0)
-![Docker](https://img.shields.io/badge/Docker-0d1117?style=for-the-badge&logo=docker&logoColor=00F5A0)
+I studied whether 4-bit quantization changes how faithfully a language model uses retrieved evidence. I compared FP16 and INT4 Llama 3 on **1,000 paired RAGTruth queries**, keeping retrieval, chunking and decoding fixed. I ran generation and evaluation in separate stages to fit within 16 GB of GPU memory.
 
-**Cloud & Blockchain**
+| Project | What I built |
+|:--|:--|
+| [Enterprise RAG](https://github.com/JoshDilipkumarPatel/Enterprise-RAG-Intelligence-Challenge) | A search pipeline that checks document permissions before retrieval and tests both ranking quality and access control. |
+| [Offline RAG](https://github.com/JoshDilipkumarPatel/Local-Retrieval-Augmented-Text-Generation) | Local question answering with sentence embeddings, FAISS and a transformer running without an external API. |
+| [Story Recall](https://github.com/JoshDilipkumarPatel/Story-Recall-Bot-Using-Narrative-Memory-System) | A narrative memory system where older details fade and frequently recalled events gain priority. |
 
-![AWS](https://img.shields.io/badge/AWS-0d1117?style=for-the-badge&logo=amazon-aws&logoColor=00F5A0)
-![GCP](https://img.shields.io/badge/GCP-0d1117?style=for-the-badge&logo=google-cloud&logoColor=00F5A0)
-![Azure](https://img.shields.io/badge/Azure-0d1117?style=for-the-badge&logo=microsoft-azure&logoColor=00F5A0)
-![Ethereum](https://img.shields.io/badge/Ethereum-0d1117?style=for-the-badge&logo=ethereum&logoColor=00F5A0)
-![Web3](https://img.shields.io/badge/Web3-0d1117?style=for-the-badge&logo=web3dotjs&logoColor=00F5A0)
+## More projects
 
-</div>
+- [Forecasting API](https://github.com/JoshDilipkumarPatel/End-to-End-Time-Series-Forecasting-System-with-API) · Compare four model families per state and serve eight-week beverage sales forecasts through FastAPI.
+- [Sales forecasting](https://github.com/JoshDilipkumarPatel/Time-Series-Sales-Forecasting) · Model seasonal demand with LightGBM, lag features and time-aware validation.
+- [Video super-resolution](https://github.com/JoshDilipkumarPatel/Video-Conversion-from-SD-to-HD-using-Diffusion-Model) · Upscale SD footage with diffusion models and reduce flicker between frames.
+- [CI/CD for a Java application](https://github.com/JoshDilipkumarPatel/Cloud-Project) · Automate builds and deployments with Jenkins, Docker and Kubernetes.
 
 ---
 
-## `research --active`
-
-> 🔬 **Quantization Impact on Hallucination in RAG Systems** *(Nov 2025 — Present)*
----
-Investigated the causal impact of 4-bit quantization on hallucination rates in retrieval-augmented language models
-by designing a controlled RAG evaluation framework with calibrated ensemble-based reliability scoring.
-
-```
-Hypothesis: Does INT4 quantization degrade contextual faithfulness in RAG models
-            under low-resource deployment constraints?
-```
-
-- Designed a **controlled RAG pipeline** (FAISS retrieval · fixed chunking · identical decoding) to isolate quantization precision as the sole independent variable
-- Built a **calibrated ensemble hallucination detector** combining DeBERTa NLI + FlowJudge semantic evaluation + lexical overlap — achieving reliable agreement with human-labeled data
-- Ran paired experiments on **1,000 RAGTruth queries (2,000 responses)** · applied **McNemar's statistical test** to compare FP16 vs INT4 Llama-3 hallucination rates
-- Engineered a **time-multiplexed GPU execution strategy** — enabling full generation + evaluation within **16GB VRAM**, keeping experiments reproducible and low-cost
-
-`Python` `HuggingFace` `FAISS` `bitsandbytes` `DeBERTa` `Llama-3`
-
----
-
-## `ls ./projects`
-
-### 🤖 AI / Machine Learning
-
-| Project | Highlights | Stack |
-|---|---|---|
-| 🎬 [**Video SD→HD Upscaler**](https://github.com/JoshDilipkumarPatel/Video-Conversion-from-SD-to-HD-using-Diffusion-Model) | Diffusion-based super-resolution · **2× speedup** over OpenCV baseline · Sliding-window GPU batching · temporal consistency refinement | `PyTorch` `Diffusion Models` `OpenCV` |
-| 🧠 [**Local RAG System**](https://github.com/JoshDilipkumarPatel/Local-Retrieval-Augmented-Text-Generation) | Fully offline RAG · 10,000+ line corpus · FAISS + TinyLlama-1.1B · similarity threshold hallucination control | `FAISS` `HuggingFace` `PyTorch` |
-| 📖 [**Story Recall Bot**](https://github.com/JoshDilipkumarPatel/Story-Recall-Bot-Using-Narrative-Memory-System) | Episodic memory w/ decay · **79% Recall@5** · BART summarization ROUGE-1: 0.512 · 4.2/5 user coherence score | `LangChain` `ChromaDB` `Streamlit` |
-| 📈 [**Time-Series Sales Forecasting**](https://github.com/JoshDilipkumarPatel/Time-Series-Sales-Forecasting) | LightGBM · RMSE 5.47 · lag features, rolling stats & seasonality · time-aware cross-validation | `LightGBM` `Pandas` `Python` |
-
-### 🔗 Blockchain & Web3
-
-| Project | Highlights | Stack |
-|---|---|---|
-| 💬 **Blockchain Messaging App** | Decentralized P2P messaging · Keccak-256 serverless peer discovery · **25% gas reduction** · deployed on Sepolia testnet | `Solidity` `Ethereum` `Web3` |
-
-### ⚙️ DevOps & Data Engineering
-
-| Project | Highlights | Stack |
-|---|---|---|
-| 🔄 **Declarative CI/CD Pipeline Designer** | Visual GitHub Actions generator · React Flow drag-and-drop · 10+ node types · cyclic dependency detection · Docker sandbox | `React` `FastAPI` `Docker` |
-| 🗄️ **ETL Pipeline for Retail Data** | CSV + REST API ingestion · normalized PostgreSQL schema · batch processing with logging & anomaly detection | `Pandas` `PostgreSQL` `Python` |
-| 🏢 **Meeting Room Management App** | Concurrency-safe scheduling · **40% lower query latency** · transaction isolation · real-time multi-user frontend | `Django` `PostgreSQL` `REST APIs` |
-
----
-
-## `git stats`
-
-<div align="center">
-
-![Josh's GitHub Stats](https://github-readme-stats.vercel.app/api?username=JoshDilipkumarPatel&show_icons=true&theme=chartreuse-dark&bg_color=0d1117&title_color=00F5A0&icon_color=00F5A0&text_color=ffffff&border_color=00F5A0)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=JoshDilipkumarPatel&layout=compact&theme=chartreuse-dark&bg_color=0d1117&title_color=00F5A0&text_color=ffffff&border_color=00F5A0)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=JoshDilipkumarPatel&theme=chartreuse-dark&background=0d1117&border=00F5A0&ring=00F5A0&fire=00F5A0&currStreakLabel=00F5A0)
-
-</div>
-
----
-
-## `ping me`
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=00F5A0)](https://www.linkedin.com/in/josh-d-patel/)
-[![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=00F5A0)](https://github.com/JoshDilipkumarPatel)
-
-</div>
-
-<div align="center">
-
-```
-> always learning. always building. always shipping.
-```
-
-![Visitor Count](https://komarev.com/ghpvc/?username=JoshDilipkumarPatel&color=00F5A0&style=flat-square&label=profile+views)
-
-</div>
+If you’re working on agent evaluation, retrieval or applied ML, [I’d love to hear from you](https://www.linkedin.com/in/josh-d-patel/).
