@@ -1,4 +1,9 @@
-![Josh Dilipkumar Patel | Machine learning engineer working on coding agents, retrieval systems and applied ML](assets/hero.png)
+![Josh Dilipkumar Patel](assets/hero.png)
+
+<p align="center">
+  <strong>Applied AI/ML Engineer</strong> | Agentic AI, LLMs &amp; RAG Systems | Fine-Tuning, Model Evaluation &amp; Backend Engineering | <strong>VIT Vellore ’26</strong>
+</p>
+
 
 <p align="center">
   <a href="https://www.linkedin.com/in/josh-d-patel/"><b>LinkedIn</b></a> &nbsp; · &nbsp;
