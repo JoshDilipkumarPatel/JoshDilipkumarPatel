@@ -25,15 +25,13 @@ I built `content-scout` to find code using BM25 and Python syntax trees. It rank
 
 [**Repository**](https://github.com/JoshDilipkumarPatel/Gemma-4-Developer-Agent-Competition-Google) · [Paper](https://www.kaggle.com/competitions/gemma-4-developer-agent-paper/writeups/new-writeup-1794504315123) · [Kaggle demo](https://www.kaggle.com/code/joshdilipkumarpatel/gemma-4-debugging-a-31b-coding-agent) · [Architecture](https://joshdilipkumarpatel.github.io/Gemma-4-Developer-Agent-Competition-Google/)
 
-[![Dark Fleet · 5th place in ML Challenge Round 2](assets/ship.png)](https://github.com/JoshDilipkumarPatel/Dark-Fleet-Round-2)
-
-**5th place in Round 2** of the [Hack4Hack ML Challenge 2026](https://hack4hack.com/hackathons/ml-challenge-qg4o)
+[![Dark Fleet · 5th place in the Hack4Hack ML Challenge 2026, Round 2](assets/hack4hack.png)](https://github.com/JoshDilipkumarPatel/Dark-Fleet-Round-2)
 
 My team classified **15,000 ships across 18 behaviours** in the Bay of Bengal using noisy reports from the Arabian Sea. An early model called 143 of 184 waiting ships anchored. We split the problem into estimating class counts and ranking which ships fit each class best.
 
 We used motion patterns and encounters across 40,000 Bay tracks to adapt those estimates. Our public macro-F1 rose from **0.2964 to 0.4361** with V4. V5 earned our best private macro-F1 of **0.4361**.
 
-[**Repository**](https://github.com/JoshDilipkumarPatel/Dark-Fleet-Round-2) · [Notebook](https://github.com/JoshDilipkumarPatel/Dark-Fleet-Round-2/blob/main/Dark_Fleet_v4.ipynb) · [Kaggle](https://www.kaggle.com/code/joshdilipkumarpatel/dark-fleet-5th-place-in-ais-classification) · [Report](https://github.com/JoshDilipkumarPatel/Dark-Fleet-Round-2/releases/download/round-2/Dark_Fleet_Josh_Patel.pdf)
+[**Repository**](https://github.com/JoshDilipkumarPatel/Dark-Fleet-Round-2) · [Competition](https://hack4hack.com/hackathons/ml-challenge-qg4o) · [Notebook](https://github.com/JoshDilipkumarPatel/Dark-Fleet-Round-2/blob/main/Dark_Fleet_v4.ipynb) · [Kaggle](https://www.kaggle.com/code/joshdilipkumarpatel/dark-fleet-5th-place-in-ais-classification) · [Report](https://github.com/JoshDilipkumarPatel/Dark-Fleet-Round-2/releases/download/round-2/Dark_Fleet_Josh_Patel.pdf)
 
 ## ML engineering at [Nexvia](https://github.com/JoshDilipkumarPatel/Nexvia-Internship)
 
