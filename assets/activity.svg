@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 196" width="960" height="196" font-family="Segoe UI,Arial,sans-serif">
+<title>12 original public projects by primary language. Python 7, Jupyter Notebook 3, Java 1, Dockerfile 1.</title>
+<rect width="960" height="196" rx="18" fill="#071526"/>
+<text x="34" y="42" fill="#7ef2db" font-family="monospace" font-size="14" font-weight="bold" letter-spacing="2">GITHUB  /  12 DEC 2026</text>
+<text x="34" y="84" font-size="31" font-weight="bold" fill="white">12 public projects</text>
+<text x="34" y="120" font-size="17" fill="#c1d1e6">By primary language on GitHub</text>
+<text x="34" y="154" font-size="15" fill="#97adc9">Excludes forks and this profile</text>
+<circle cx="353" cy="146" r="6" fill="#70e6d0"/><text x="367" y="151" fill="#e2ebfa" font-size="16">Python  ·  7</text>
+<g transform="translate(365 55)" fill="#70e6d0"><path d="M0 -12L22 0V42L0 54L-22 42V0Z"/><path d="M0 12L22 0V42L0 54Z" fill="#021326" opacity=".48"/><path d="M0 12L-22 0V42L0 54Z" fill="#021326" opacity=".23"/></g>
+<g transform="translate(413 55)" fill="#70e6d0"><path d="M0 -12L22 0V42L0 54L-22 42V0Z"/><path d="M0 12L22 0V42L0 54Z" fill="#021326" opacity=".48"/><path d="M0 12L-22 0V42L0 54Z" fill="#021326" opacity=".23"/></g>
+<g transform="translate(461 55)" fill="#70e6d0"><path d="M0 -12L22 0V42L0 54L-22 42V0Z"/><path d="M0 12L22 0V42L0 54Z" fill="#021326" opacity=".48"/><path d="M0 12L-22 0V42L0 54Z" fill="#021326" opacity=".23"/></g>
+<g transform="translate(509 55)" fill="#70e6d0"><path d="M0 -12L22 0V42L0 54L-22 42V0Z"/><path d="M0 12L22 0V42L0 54Z" fill="#021326" opacity=".48"/><path d="M0 12L-22 0V42L0 54Z" fill="#021326" opacity=".23"/></g>
+<g transform="translate(557 55)" fill="#70e6d0"><path d="M0 -12L22 0V42L0 54L-22 42V0Z"/><path d="M0 12L22 0V42L0 54Z" fill="#021326" opacity=".48"/><path d="M0 12L-22 0V42L0 54Z" fill="#021326" opacity=".23"/></g>
+<g transform="translate(605 55)" fill="#70e6d0"><path d="M0 -12L22 0V42L0 54L-22 42V0Z"/><path d="M0 12L22 0V42L0 54Z" fill="#021326" opacity=".48"/><path d="M0 12L-22 0V42L0 54Z" fill="#021326" opacity=".23"/></g>
+<g transform="translate(653 55)" fill="#70e6d0"><path d="M0 -12L22 0V42L0 54L-22 42V0Z"/><path d="M0 12L22 0V42L0 54Z" fill="#021326" opacity=".48"/><path d="M0 12L-22 0V42L0 54Z" fill="#021326" opacity=".23"/></g>
+<circle cx="482" cy="146" r="6" fill="#b3a3ff"/><text x="496" y="151" fill="#e2ebfa" font-size="16">Jupyter Notebook  ·  3</text>
+<g transform="translate(701 55)" fill="#b3a3ff"><path d="M0 -12L22 0V42L0 54L-22 42V0Z"/><path d="M0 12L22 0V42L0 54Z" fill="#021326" opacity=".48"/><path d="M0 12L-22 0V42L0 54Z" fill="#021326" opacity=".23"/></g>
+<g transform="translate(749 55)" fill="#b3a3ff"><path d="M0 -12L22 0V42L0 54L-22 42V0Z"/><path d="M0 12L22 0V42L0 54Z" fill="#021326" opacity=".48"/><path d="M0 12L-22 0V42L0 54Z" fill="#021326" opacity=".23"/></g>
+<g transform="translate(797 55)" fill="#b3a3ff"><path d="M0 -12L22 0V42L0 54L-22 42V0Z"/><path d="M0 12L22 0V42L0 54Z" fill="#021326" opacity=".48"/><path d="M0 12L-22 0V42L0 54Z" fill="#021326" opacity=".23"/></g>
+<circle cx="687" cy="146" r="6" fill="#ffbb79"/><text x="701" y="151" fill="#e2ebfa" font-size="16">Java  ·  1</text>
+<g transform="translate(845 55)" fill="#ffbb79"><path d="M0 -12L22 0V42L0 54L-22 42V0Z"/><path d="M0 12L22 0V42L0 54Z" fill="#021326" opacity=".48"/><path d="M0 12L-22 0V42L0 54Z" fill="#021326" opacity=".23"/></g>
+<circle cx="800" cy="146" r="6" fill="#6eb5ff"/><text x="814" y="151" fill="#e2ebfa" font-size="16">Dockerfile  ·  1</text>
+<g transform="translate(893 55)" fill="#6eb5ff"><path d="M0 -12L22 0V42L0 54L-22 42V0Z"/><path d="M0 12L22 0V42L0 54Z" fill="#021326" opacity=".48"/><path d="M0 12L-22 0V42L0 54Z" fill="#021326" opacity=".23"/></g>
+</svg>

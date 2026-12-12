@@ -1,7 +1,8 @@
-![Josh Dilipkumar Patel](assets/hero.png)
+![Josh Dilipkumar Patel · build. measure. iterate. ship.](assets/hero.png)
 
 <p align="center">
-  <strong>Applied AI/ML Engineer</strong> | Agentic AI, LLMs &amp; RAG Systems | Fine-Tuning, Model Evaluation &amp; Backend Engineering | <strong>VIT Vellore ’26</strong>
+  <strong>Applied AI/ML Engineer</strong> | Agentic AI, LLMs &amp; RAG Systems<br/>
+  Fine-Tuning, Model Evaluation &amp; Backend Engineering | <strong>VIT Vellore ’26</strong>
 </p>
 
 
@@ -12,7 +13,7 @@
   <a href="https://github.com/JoshDilipkumarPatel/Dark-Fleet-Round-2/releases/download/round-2/Dark_Fleet_Josh_Patel.pdf"><b>Report</b></a>
 </p>
 
-I build ML systems and the tests that tell me when they’re wrong. Recently, I’ve been exploring how coding agents find the right function and how classifiers learn from noisy field reports.
+I build ML systems and test where they break. At Nexvia, I worked on recommendations and fraud detection. My recent work looks at how coding agents locate bugs and how well ship classifiers generalize across regions.
 
 ## Featured work
 
@@ -28,7 +29,7 @@ I built `content-scout` to find code using BM25 and Python syntax trees. It rank
 
 My team classified **15,000 ships across 18 behaviours** in the Bay of Bengal using noisy reports from the Arabian Sea. An early model called 143 of 184 waiting ships anchored. We split the problem into estimating class counts and ranking which ships fit each class best.
 
-We used motion patterns and encounters across 40,000 Bay tracks to adapt those estimates. Our public macro-F1 rose **from 0.2964 to 0.4361**. Our final leaderboard score was **0.4352**.
+We used motion patterns and encounters across 40,000 Bay tracks to adapt those estimates. We finished **5th**. V4 led our public submissions with **0.4361 macro-F1**. V5 scored highest on the private split at **0.4361**.
 
 [**Repository**](https://github.com/JoshDilipkumarPatel/Dark-Fleet-Round-2) · [Notebook](https://github.com/JoshDilipkumarPatel/Dark-Fleet-Round-2/blob/main/Dark_Fleet_v4.ipynb) · [Kaggle](https://www.kaggle.com/code/joshdilipkumarpatel/dark-fleet-5th-place-in-ais-classification) · [Report](https://github.com/JoshDilipkumarPatel/Dark-Fleet-Round-2/releases/download/round-2/Dark_Fleet_Josh_Patel.pdf)
 
@@ -46,7 +47,7 @@ During my AI/ML engineering internship, I worked on two ranking problems.
 
 | Project | What I built |
 |:--|:--|
-| [Enterprise RAG](https://github.com/JoshDilipkumarPatel/Enterprise-RAG-Intelligence-Challenge) | Permission-aware search with tests for ranking quality and document access. |
+| [Enterprise RAG](https://github.com/JoshDilipkumarPatel/Enterprise-RAG-Intelligence-Challenge) | I filtered documents by role before ranking them. The system passed **100% of access checks** in the project evaluation. |
 | [Offline RAG](https://github.com/JoshDilipkumarPatel/Local-Retrieval-Augmented-Text-Generation) | Local question answering with sentence embeddings, FAISS and a transformer. |
 | [Story Recall](https://github.com/JoshDilipkumarPatel/Story-Recall-Bot-Using-Narrative-Memory-System) | Narrative memory that prioritizes frequently recalled events as older details fade. |
 
@@ -60,6 +61,20 @@ During my AI/ML engineering internship, I worked on two ranking problems.
 
 </details>
 
+<details>
+<summary><strong><code>$ skills --list</code></strong></summary>
+
+| Area | Tools I use |
+|:--|:--|
+| Agent development and serving | Google ADK, vLLM, QLoRA |
+| Retrieval and ranking | BM25, FAISS, TensorFlow Recommenders |
+| Model training | PyTorch, XGBoost, LightGBM |
+| Backend and deployment | FastAPI, Docker, Jenkins, Kubernetes |
+
+</details>
+
+[![12 public projects by primary language. Python 7, Jupyter Notebook 3, Java 1, Dockerfile 1.](assets/activity.svg)](https://github.com/JoshDilipkumarPatel?tab=repositories)
+
 ---
 
-If you’re working on agent evaluation, retrieval or applied ML, [I’d love to hear from you](https://www.linkedin.com/in/josh-d-patel/).
+I’m open to **applied AI/ML engineering roles** and research collaborations. [Reach me on LinkedIn](https://www.linkedin.com/in/josh-d-patel/).
