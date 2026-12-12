@@ -1,4 +1,4 @@
-![Josh Dilipkumar Patel · build. measure. iterate. ship.](assets/hero.png)
+![Josh Dilipkumar Patel · build. measure. iterate. ship.](assets/whoami.png)
 
 <p align="center">
   <strong>Applied AI/ML Engineer</strong> | Agentic AI, LLMs &amp; RAG Systems<br/>
