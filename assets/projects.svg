@@ -1,35 +1,35 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="264" viewBox="0 0 1000 264" font-family="Arial, sans-serif">
 <rect width="1000" height="264" rx="18" fill="#0b1422"/>
 <path d="M413 30V234" stroke="#344154"/>
-<text x="28" y="43" font-size="26" font-weight="700" fill="#64ffda">13 public projects</text>
+<text x="28" y="43" font-size="26" font-weight="700" fill="#64ffda">14 public projects</text>
 <text x="28" y="75" font-size="20" font-weight="500" fill="#b6c5d8">Primary language</text>
 <text x="443" y="43" font-size="26" font-weight="700" fill="#64ffda">Latest pushes</text>
 <text x="443" y="75" font-size="19" font-weight="500" fill="#b6c5d8">Repository</text>
 <text x="723" y="75" font-size="19" font-weight="500" fill="#b6c5d8">Date (UTC)</text>
 <text x="870" y="75" font-size="19" font-weight="500" fill="#b6c5d8">My commits</text>
-<rect x="28.0" y="97" width="183.2" height="11" rx="3" fill="#64ffda"/>
+<rect x="28.0" y="97" width="170.0" height="11" rx="3" fill="#64ffda"/>
 <circle cx="35" cy="144" r="6" fill="#64ffda"/>
 <text x="54" y="151" font-size="21" font-weight="500" fill="#edf5ff">Python</text>
 <text x="340" y="151" font-size="21" font-weight="500" fill="#edf5ff">7</text>
-<rect x="213.2" y="97" width="77.4" height="11" rx="3" fill="#b29aff"/>
+<rect x="200.0" y="97" width="71.7" height="11" rx="3" fill="#b29aff"/>
 <circle cx="35" cy="173" r="6" fill="#b29aff"/>
 <text x="54" y="180" font-size="21" font-weight="500" fill="#edf5ff">Jupyter Notebook</text>
 <text x="340" y="180" font-size="21" font-weight="500" fill="#edf5ff">3</text>
-<rect x="292.6" y="97" width="24.5" height="11" rx="3" fill="#66bdff"/>
+<rect x="273.7" y="97" width="47.1" height="11" rx="3" fill="#66bdff"/>
 <circle cx="35" cy="202" r="6" fill="#66bdff"/>
-<text x="54" y="209" font-size="21" font-weight="500" fill="#edf5ff">Dockerfile</text>
-<text x="340" y="209" font-size="21" font-weight="500" fill="#edf5ff">1</text>
-<rect x="319.1" y="97" width="50.9" height="11" rx="3" fill="#ffc077"/>
+<text x="54" y="209" font-size="21" font-weight="500" fill="#edf5ff">TypeScript</text>
+<text x="340" y="209" font-size="21" font-weight="500" fill="#edf5ff">2</text>
+<rect x="322.9" y="97" width="47.1" height="11" rx="3" fill="#ffc077"/>
 <circle cx="35" cy="231" r="6" fill="#ffc077"/>
 <text x="54" y="238" font-size="21" font-weight="500" fill="#edf5ff">Remaining</text>
 <text x="340" y="238" font-size="21" font-weight="500" fill="#edf5ff">2</text>
-<text x="443" y="122" font-size="21" font-weight="500" fill="#edf5ff">dawasaathi-ps2</text>
-<text x="723" y="122" font-size="19" font-weight="500" fill="#edf5ff">2026-12-16</text>
-<text x="907" y="122" font-size="22" font-weight="700" fill="#64ffda">8</text>
-<text x="443" y="176" font-size="21" font-weight="500" fill="#edf5ff">Dark-Fleet-Round-2</text>
-<text x="723" y="176" font-size="19" font-weight="500" fill="#edf5ff">2026-12-12</text>
-<text x="907" y="176" font-size="22" font-weight="700" fill="#64ffda">4</text>
-<text x="443" y="230" font-size="21" font-weight="500" fill="#edf5ff">Gemma 4 Agent</text>
-<text x="723" y="230" font-size="19" font-weight="500" fill="#edf5ff">2026-12-08</text>
-<text x="907" y="230" font-size="22" font-weight="700" fill="#64ffda">7</text>
+<text x="443" y="122" font-size="21" font-weight="500" fill="#edf5ff">almoner</text>
+<text x="723" y="122" font-size="19" font-weight="500" fill="#edf5ff">2026-12-20</text>
+<text x="907" y="122" font-size="22" font-weight="700" fill="#64ffda">4</text>
+<text x="443" y="176" font-size="21" font-weight="500" fill="#edf5ff">dawasaathi-ps2</text>
+<text x="723" y="176" font-size="19" font-weight="500" fill="#edf5ff">2026-12-16</text>
+<text x="907" y="176" font-size="22" font-weight="700" fill="#64ffda">8</text>
+<text x="443" y="230" font-size="21" font-weight="500" fill="#edf5ff">Dark-Fleet-Round-2</text>
+<text x="723" y="230" font-size="19" font-weight="500" fill="#edf5ff">2026-12-12</text>
+<text x="907" y="230" font-size="22" font-weight="700" fill="#64ffda">4</text>
 </svg>
